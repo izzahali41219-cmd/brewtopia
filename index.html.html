@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brewtopia</title>
+<style>
+     button{
+                background-color: #A8C7D6;
+                border: 2px solid black;
+                border-radius: 10px;
+                height: 30px;
+                margin-left: 30%;padding: 5%;
+                padding-bottom: 5%;
+                 display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top: 3%;
+
+            }
+           
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif
+}
+body{
+    background:#fff8f0;
+    color:#333
+}
+header{
+    background:#84AABC;
+    color:#fff;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0
+}
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:20px
+}
+.hero{
+    height:70vh;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaeWL5WbIuzc3l3MPIMLpKFLKKjmr9fUnlSnbpVQp2qw&s=10') 
+    center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:#fff
+}
+.hero h1{
+    font-size:52px
+}.hero p{
+    margin:15px 0
+}
+.btn{
+    display:inline-block;
+    background:#4B7A90;
+    color:#fff;
+    padding:12px 24px;
+    border-radius:30px;
+    text-decoration:none;
+}
+.btn:hover{
+    background:#4B7A90
+}
+section{
+    padding:60px 8%;
+}
+h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center
+}
+.card{
+    background:#fff;
+    padding:15px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);width:280px;
+    transition:.3s
+}
+.card:hover{
+    transform:translateY(-8px)
+}
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px
+}
+ul{
+    max-width:500px;
+    margin:auto;line-height:2
+}
+footer{
+    background:#333;
+    color:#fff;
+    text-align:center;
+    padding:20px
+}
+@media(max-width:768px)
+{header{flex-direction:column}
+.hero h1{font-size:36px}}
+#container{
+    display:flex;
+    gap: 20px;
+}
+    img{
+    width: calc(100% - 390px);
+    margin: 0 auto;
+    height: 60vh;
+    border-radius: 6px;
+    box-shadow: #A8C7D6;
+    border-color: #84AABC;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center
+
+}
+.text{
+    position: absolute;
+    top: 20px;      /* Distance from top */
+    left: 20px;     /* Distance from left */
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+}
+</style></head>
+<body>
+<header><h2>BREW TOPIA</h2><nav><a href="#">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#contact">Contact</a></nav></header>
+<section class="hero"><div><h1>Freshly Brewed Coffee, Freshly Baked Happiness</h1><p>Life's Better with Coffee and Cake</p><a class="btn" href="#menu">View Menu</a></div></section>
+<section id="about"><h2>About Us</h2><p style="max-width:700px;margin:auto;text-align:center">Founded in 2024, Bretopia began with a simple dream—to bring together freshly baked cakes, artisan pastries, and rich coffee under one roof. Our commitment to quality, fresh ingredients, and warm hospitality quickly made us a favorite destination for families and friends. Today, every treat we serve is crafted with passion, creating sweet moments worth sharing</p></section>
+<section id="menu"><h2><b>Best Sellers<b></h2>
+ <div id="container"><div class="cards">
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9zScH_Elp2lJCLo9a7WgSoixBQ98f9wZXVwlG0gB3mQ&s=10">
+    <h3>choclate cake</h3><p>$12 <br>Rich Chocolate-Velvety Delight </p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8mcDq6v9GR56ulp6y5iO6jxsn3uFvb3eq7gThL3wsHg&s=10">
+    <h3>cold-coffee</h3><p>$14 - Silky Smooth Coffee Bliss</p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOUPdoOefyRDhiLgQVELY-Z6gHVZPOyY3HxABRe0RK4A&s=10">
+    <h3>Jam heart cookies</h3><p>$10 - delicous, rich</p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA7UCaZGeQTbDTVsX1m2GOZMj_cCQO62cw3_hWkyIysw&s=10">
+    <h3>Loyus cake</h3><p>$10 - Lotus Delight Caramel Bliss</p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwx_J_EfiXLHtpUKkDPTuiATokHHpoVvniX9wtkGZ_Vg&s=10">
+    <h3>hot coffee</h3><p>$7 - Rich Aroma Bold Flavor</p></div>
+</div>
+</div>
+<H1 align="center" style= "font-family: Georgia, 'Times New Roman', Times, serif; margin-bottom: 5%; margin-top: 5%; align-content: center;">CAKES</H1>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkVBVL5MECI50AOFfFjb4OCbyP_IXeY1MFzzUSNi4zAw&s=10"></section>
+    <div id="container"><div class="cards">
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9zScH_Elp2lJCLo9a7WgSoixBQ98f9wZXVwlG0gB3mQ&s=10"><h3>choclate cake</h3><p>$12 <br>Rich Chocolate-Velvety Delight </p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB_lbZ6iRnXDny9rTqRd_-ZSgdYxLRrDwJ1RYdUC_D0A&s=10"><h3>simple design</h3><p>$14 - creamy birthday Cake</p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAGW6qhTrtikF9jrqEUFX70xO3mz6g066j13Edf_9agoUSksUvY58HcyYT&s=10"><h3>butterfly style</h3><p>$15 - delicous, rich Cake</p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA7UCaZGeQTbDTVsX1m2GOZMj_cCQO62cw3_hWkyIysw&s=10"><h3>Loyus cake</h3><p>$10 - Lotus Delight Caramel Bliss</p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwNxOc2GwNXol15L64UFmjkDztk5svhf2b9Yc_Wpz3SQ&s=10"><h3>double choclate</h3><p>$10 - Double Delight Rich Chocolate</p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST3nA3zY661V1r35a_H4054xPTI0ud7W2Zwq-0DXlOtg&s=10"><h3>vinalla n strawberry</h3><p>$12 - Sweet Indulgence Creamy Delight</p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVyxcCZCD_mRUCXhiE9R8YGVeOcWhDA3eyNCAaBeldLg&s=10"><h3>fruity cream cake</h3><p>$15 - creamy n yummy </p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwuIY797UvdYvjvUvb48NWMEIi05HTmJ4e1so3gAzoCg&s=10"><h3>cherry cake</h3><p>$12 - Fruity Delight Cherry Bliss</p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO-_LUnQlFxfHct-X3cyBMXo_OI2rwmRl7sv0ctG1kdA&s=10"><h3>choclate n cream</h3><p>$10 - Chocolate Dream Premium Cocoa</p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGyFW15PTcHjU6bA5RLT-xi5Bo5ig-SkicWCuAPJC-xQ&s=10"><h3>strawberry and cream cake</h3><p>$13 - Silky Cream Sweet Harmony</p></div>
+</div>
+</div>
+<section>
+    <h1  align="center" style= "font-family: Georgia, 'Times New Roman', Times, serif; margin-bottom: 5%; margin-top: 5%; align-content: center;">COFFEE</h1>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDulcs8QZiQKrlwbc13FLkN5_rkHtjP1l6tiy-fpQ4CA&s=10">
+</section>
+<div id="container"><div class="cards">
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv8EyAGZ5pF7USY5uqh29-EEAwtpbtzFaw1Qg2sbV-rg&s=10"><h3> Moca Iced Coffee</h3><p>$12 <br> creamy-choclatey</p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ80JhOdO01qCDp6Q6QuZhqyZ20KQJDndl-FWz6khjEyA&s=10"><h3>Caramel Iced Coffee </h3><p>$10 <br> -  </p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8mcDq6v9GR56ulp6y5iO6jxsn3uFvb3eq7gThL3wsHg&s=10"><h3>Cold Coffee </h3><p>$12 <br> -  </p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcefZYJt_OhE2t5r9L-wbut6xBEfmVyPcm-8mGCNpVLw&s=10"><h3>Coffee shake </h3><p>$12 <br> -  </p></div>
+<div class="card">
+    <img src="https://i.pinimg.com/736x/f0/45/63/f0456360847ccb1ff8bb1d72b7714c1a.jpg"><h3>Iced americano </h3><p>$10 <br> -  </p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-sEADYtqVVV3jkk1WIzQbrhfRLEORZc81U2fMRSLJzA&s=10"><h3>Raspberyy Iced Coffee </h3><p>$12 <br> -  </p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwx_J_EfiXLHtpUKkDPTuiATokHHpoVvniX9wtkGZ_Vg&s=10"><h3>Hot Coffee </h3><p>$7 <br> -  </p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjUEADIfw0lajMSTjPrlZdIo4wptRD-9nvlzb_ciO1LA&s=10"><h3>Choclate hot coffee  </h3><p>$10 <br> -  </p></div>
+<div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE3QbfHn_NoXwpxM4MoxKRtKOnD9Bh0ehuzBXzO69TfA&s=10"><h3>cappucino </h3><p>$8 <br> -  </p></div></div></div>
+    <p>
+        <creamy-choclatey>izzah ali</creamy-choclatey>
+    <section>
+<section id="contact"><h2>Contact</h2><p style="text-align:center;line-height:2">📍 Main Road<br>📞 03026771065<br>✉ izzahali41219@gmail.com</p></section>
+<footer>@ Brewtopia</footer></body></html>
